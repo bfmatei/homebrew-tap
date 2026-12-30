@@ -1,6 +1,6 @@
 cask "placy" do
-  version "1.0.0"
-  sha256 "66297d92a831c412cdcd3dbfb504da9d63d487544426eba7812ad6bb114410fc"
+  version "1.0.1"
+  sha256 "7b3748d6adc1904684cb019369d179cfbd878ab5526b67081678f1d3b8b247db"
 
   url "https://github.com/bfmatei/placy/releases/download/v#{version}/Placy.zip"
   name "Placy"
